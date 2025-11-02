@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - Cake Shop</title>
+    <link rel="stylesheet" href="static/css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Cake Shop Admin Panel</h1>
+    </header>
+
+    <main class="container">
+        <h2>Add a New Cake</h2>
+        <form id="add-cake-form">
+            <div class="form-group">
+                <label for="cake-name">Name:</label>
+                <input type="text" id="cake-name" required>
+            </div>
+            <div class="form-group">
+                <label for="cake-price">Price:</label>
+                <input type="number" id="cake-price" step="0.01" required>
+            </div>
+            <div class="form-group">
+                <label for="cake-image-url">Image URL:</label>
+                <input type="text" id="cake-image-url">
+            </div>
+            <div class="form-group">
+                <label for="cake-description">Description:</label>
+                <textarea id="cake-description" rows="4"></textarea>
+            </div>
+            <div class="form-group">
+                <label for="cake-flavors">Flavors (comma-separated):</label>
+                <input type="text" id="cake-flavors" required>
+            </div>
+            <div class="form-group">
+                <label for="cake-fondants">Fondants (comma-separated):</label>
+                <input type="text" id="cake-fondants" required>
+            </div>
+            <div class="form-group">
+                <label for="cake-fillings">Fillings (comma-separated):</label>
+                <input type="text" id="cake-fillings" required>
+            </div>
+            <button type="submit">Add Cake</button>
+        </form>
+    </main>
+
+    <script src="static/js/admin.js"></script>
+</body>
+</html>

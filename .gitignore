@@ -1,0 +1,20 @@
+```gitignore
+# Python specific
+###################
+# Byte-compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# IDEs and editors
+###################
+.vscode/
+.idea/
+*.sublime-project
